@@ -12,7 +12,9 @@ The principles are demonstrated in multiple programming languages to show their 
 
 Please choose your preferred language below to see detailed explanations and code examples for each clean code principle.
 
-* ### [Guide Using JavaScript Examples](./guide/javascript-guide.md)
+* ### [JavaScript Examples](./guide/javascript-guide.md)
+* ### [PHP Examples](./guide/php-guide.md)
+* ### [Python Examples](./guide/python-guide.md)
 
 ---
 
