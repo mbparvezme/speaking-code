@@ -1,4 +1,4 @@
-# speaking-code: Clean Code Principles and Practical Guide
+# Clean Code Principles and Practical Guide
 
 > Based on my upcoming book **"Speaking Code: The Language of Software Simplicity"**.
 
