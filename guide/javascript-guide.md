@@ -39,6 +39,7 @@ async function getUserPosts(userId) {
     }
 }
 ```
+<br>
 
 ## 2. Naming with Intent
 **Principle:** Names for variables, functions, and classes should immediately reveal their purpose.
@@ -67,6 +68,7 @@ const deactivateProfileButton = userProfileContainer.querySelector('.action-butt
 userStatusText.textContent = 'Active';
 deactivateProfileButton.disabled = true;
 ```
+<br>
 
 ## 3. Functions That Do One Thing
 **Principle:** A function should have a single, well-defined responsibility.
@@ -121,6 +123,7 @@ function handleProfileUpdate(event) {
 }
 
 ```
+<br>
 
 ## 4. Effective Comments (Explain the "Why")
 **Principle:** Good comments explain why the code is the way it is, not what it does. The code itself should be clear enough to explain the "what".
@@ -146,6 +149,7 @@ if (LEGACY_INVOICE_ID_REGEX.test(inputId)) {
     // ...
 }
 ```
+<br>
 
 ## 5. Formatting and Layout
 **Principle:** A consistent, clean layout guides the reader and reduces mental friction. High-level concepts should come before low-level details.
@@ -192,6 +196,7 @@ function _applyTax(total) {
     return total * (1 + TAX_RATE);
 }
 ```
+<br>
 
 ## 6. Clean Error Handling
 **Principle:** Use exceptions to handle errors, separating the error-handling logic from the main "happy path" of your code.
@@ -227,6 +232,7 @@ function loadUserConfig() {
     }
 }
 ```
+<br>
 
 ## 7. SOLID Principles
 These five principles help create flexible and maintainable object-oriented designs.
@@ -444,7 +450,7 @@ class DataChart {
     }
 }
 ```
-
+<br>
 
 ## 8. The Art of Refactoring
 **Principle:** Improve the design of existing code without changing its external behavior.
@@ -472,6 +478,7 @@ function createUserList(users) {
     return `<ul>\n${listItems.join('\n')}\n</ul>`;
 }
 ```
+<br>
 
 ## 9. Tests as a Living Specification
 **Principle:** Write clean, focused tests that describe the behavior of your code.
@@ -507,6 +514,7 @@ describe('calculateTotal', () => {
     });
 });
 ```
+<br>
 
 ## Master Checklist
 Use this as a quick reference during your daily work or for code reviews.
